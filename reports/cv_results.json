@@ -1,0 +1,14 @@
+{
+  "logistic_regression": {
+    "roc_auc_mean": 0.8459527189246974,
+    "roc_auc_std": 0.012409919912800488
+  },
+  "random_forest": {
+    "roc_auc_mean": 0.8444962501204687,
+    "roc_auc_std": 0.008439831651632458
+  },
+  "hist_gradient_boosting": {
+    "roc_auc_mean": 0.8427408285520486,
+    "roc_auc_std": 0.009048674727472414
+  }
+}
